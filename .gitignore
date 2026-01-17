@@ -1,0 +1,10 @@
+# Entorno virtual
+monitoreo_env/
+venv/
+__pycache__/
+*.pyc
+
+# Airflow
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/logs/
